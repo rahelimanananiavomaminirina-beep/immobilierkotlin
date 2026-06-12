@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ImmoPremium</string>
+
+    <!-- Navigation -->
+    <string name="title_listings">Annonces</string>
+    <string name="title_map">Carte</string>
+    <string name="title_favorites">Favoris</string>
+    <string name="title_profile">Profil</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Bon retour !</string>
+    <string name="create_account">Créer un compte</string>
+    <string name="login">Se connecter</string>
+    <string name="register">S\'inscrire</string>
+    <string name="skip_login">Continuer sans compte</string>
+
+    <!-- Properties -->
+    <string name="biens_trouves">%d biens trouvés</string>
+    <string name="empty_favorites">Vos favoris sont vides</string>
+    <string name="empty_favorites_desc">Parcourez les annonces et cliquez sur le coeur pour ajouter des biens ici.</string>
+    <string name="contact_agent">Contacter</string>
+    <string name="request_visit">Visite</string>
+</resources>

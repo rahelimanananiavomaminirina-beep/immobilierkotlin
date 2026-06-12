@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Quand le bouton est sélectionné : fond bleu -->
+    <item android:color="#1A3C5E" android:state_checked="true" />
+    <!-- Quand le bouton n'est pas sélectionné : fond blanc -->
+    <item android:color="@android:color/white" />
+</selector>
